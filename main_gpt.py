@@ -8,7 +8,7 @@ from datetime import datetime, timedelta
 # =========================
 BOT_TOKEN = "NONE"
 SUPPORT = "@imperiaVPN_support"
-ADMIN_USERNAME = "Ilya_Alokhin"  # без @
+ADMIN_USERNAME = "NONE"  # без @
 
 bot = telebot.TeleBot(BOT_TOKEN)
 USERS_FILE = "users.json"
