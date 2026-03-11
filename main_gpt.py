@@ -6,7 +6,7 @@ from datetime import datetime, timedelta
 # =========================
 # Настройки
 # =========================
-BOT_TOKEN = "8793477879:AAEQsEUzEE2xST_m2S493XvzviJbTjF7yM4"
+BOT_TOKEN = "NONE"
 SUPPORT = "@imperiaVPN_support"
 ADMIN_USERNAME = "Ilya_Alokhin"  # без @
 
