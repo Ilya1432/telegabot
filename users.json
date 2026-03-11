@@ -1,0 +1,25 @@
+{
+    "ilya_alokhin": {
+        "id": 2111046087,
+        "username": "Ilya_Alokhin",
+        "first_name": "Илья",
+        "balance": 0,
+        "bonuses": 50,
+        "keys": [
+            {
+                "link": "https://89.125.181.32:2096/sub/pbnzoivaetak5psc",
+                "duration_days": 10,
+                "issued_at": "2026-03-11 18:06:20",
+                "expires_at": "2026-03-21 18:06:20"
+            }
+        ]
+    },
+    "imperiavpn_bot": {
+        "id": 8793477879,
+        "username": "imperiaVPN_bot",
+        "first_name": "Imperia VPN",
+        "balance": 0,
+        "bonuses": 50,
+        "keys": []
+    }
+}
